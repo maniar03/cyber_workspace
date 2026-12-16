@@ -1,0 +1,8 @@
+CPU Model :- Intel(R) Core(TM) Ultra 5 225H 
+Cores Count :- 14
+Total RAM :- 16 GB DDR5
+Drive's Model and Size :- NVMe MTFDKBA512QGN-1BN1AABGA | 476.94 GB 
+GPU Name :- Intel(R) Graphics
+Motherboard maker :- ASUSTeK COMPUTER INC.
+Motherboard model :- X1607CA
+
