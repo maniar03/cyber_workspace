@@ -1,0 +1,5 @@
+Model:- NVMe MTFDKBA512QGN-1BN1AABGA
+Capacity :- 476.94 GB
+Type (HDD or SSD) :- SSD
+Interface (SATA or NVMe) :- NVMe
+Health status :- Healthy

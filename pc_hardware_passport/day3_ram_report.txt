@@ -1,0 +1,5 @@
+RAM module's size :- 16 GB
+DDR generation :- 34(DDR5)
+Rated speed :- 5600
+Slot label :- BANK 0
+Plus slots :- 1
