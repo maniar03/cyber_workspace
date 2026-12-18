@@ -1,0 +1,4 @@
+RAM Slot :- 2
+M.2 Slot :- unknown
+SATA Port :- unknown
+PCIe Port :- 1

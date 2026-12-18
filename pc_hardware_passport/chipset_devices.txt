@@ -1,0 +1,9 @@
+1. USB Controller - USB Bus
+2. SATA Controller - SATA Bus
+3. NVMe Controller - PCIe Bus
+4. LAN Controller - Ethernet Bus
+5. Audio Controller - HD Audio Bus
+6. SMBus Controller - System Management Bus
+7. Graphics Controller - PCIe Bus (if discrete GPU)
+8. HDMI Output - HDMI Interface
+9. VGA Output - VGA Interface (if available)
