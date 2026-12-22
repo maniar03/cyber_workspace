@@ -1,0 +1,7 @@
+GPU's name :- Intel(R) Graphics
+Driver Version :- 32.0.101.8132
+Driver Date :- 19-09-2025 5.30.00 AM
+Max Refresh Rate :- 60
+Min Refresh Rate :- 48
+Screen Resolution :- 1920 x 1200 
+Video Memory :- 8.8 GB

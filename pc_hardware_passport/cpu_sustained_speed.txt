@@ -1,0 +1,26 @@
+after 1 minute :- 
+	
+	CPU utilization :- 10%
+	Speed :- 1.33 GHz
+
+after 2 minute :- 
+	
+	CPU utilization :- 7%
+	Speed :- 1.33 GHz
+
+after 3 minute :- 
+	
+	CPU utilization :- 9%
+	Speed :- 1.33 GHz
+
+after 4 minute :- 
+	
+	CPU utilization :- 6%
+	Speed :- 1.33 GHz
+
+after 5 minute :- 
+	
+	CPU utilization :- 10%
+	Speed :- 1.33 GHz
+
+
