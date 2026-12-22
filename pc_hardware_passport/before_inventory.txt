@@ -1,0 +1,5 @@
+RAM modules :- 16 GB DDR5
+drives :- NVMe MTFDKBA512QGN-1BN1AABGA
+CPU name :- Intel(R) Core(TM) Ultra 5 225H
+GPU name :- Intel(R) Graphics
+

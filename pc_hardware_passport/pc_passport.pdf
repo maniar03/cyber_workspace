@@ -1,0 +1,39 @@
+Fictional College Lab 
+
+Motherboard
+Motherboard maker :- ASUSTeK COMPUTER INC.
+Motherboard model :- X1607CA
+BIOS Version and Date :- American Megatrends International, LLC. X1607CA.312, 09-04-2026
+chipset name :- intel arrow lake
+form factor :- custom proprietary laptop motherboard
+
+
+RAM
+RAM module's size :- 16 GB
+DDR generation :- 34(DDR5)
+Rated speed :- 5600
+Slot label :- BANK 0
+Plus slots :- 1
+
+CPU
+DeviceID :- CPU0                                                                                            
+Name :- Intel(R) Core(TM) Ultra 5 225H
+MaxClockSpeed :- 1700
+
+STORAGE
+Name :- NVMe MTFDKBA512QGN-1BN1AABGA
+Capacity :- 477 GB
+
+GPU
+Name :- Intel(R) Graphics
+Driver version :- 32.0.101.8132
+Driver date :- 19-09-2025
+GPU Memory :- 8.8 GB
+
+COOLING
+InstanceName :- ACPI\ThermalZone\THRM_0
+ThermalConstant1 :- 4
+ThermalConstant2 :- 3
+ThermalStamp :- 23
+
+

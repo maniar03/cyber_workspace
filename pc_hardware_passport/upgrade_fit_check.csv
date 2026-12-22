@@ -1,0 +1,4 @@
+item, fits (yes or no), evidence_file
+one 16 GB DDR5 stick, yes, day3_ram_report.txt
+one extra NVMe M.2 SSD, yes, slot_usage_map.txt
+one 3.5-inch HDD, no, day3_ram_report.txt
