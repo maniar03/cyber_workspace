@@ -1,0 +1,13 @@
+disable camera
+
+Status     Class           FriendlyName                                                                  
+------     -----           ------------                                                                  
+OK         Camera          ASUS IR camera                                                                
+Error      Camera          ASUS FHD webcam 
+
+enable camera
+
+Status     Class           FriendlyName                                                                  
+------     -----           ------------                                                                  
+OK         Camera          ASUS IR camera                                                                
+OK         Camera          ASUS FHD webcam    

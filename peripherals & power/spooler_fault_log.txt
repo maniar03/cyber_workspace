@@ -1,0 +1,12 @@
+﻿stop service
+
+Status   Name               DisplayName
+------   ----               -----------
+Stopped  Spooler            Print Spooler
+
+start service
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+
