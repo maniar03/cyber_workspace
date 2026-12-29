@@ -1,0 +1,16 @@
+1. 
+Name          : FRONTDESK_BILLS
+DriverName    : Microsoft Print To PDF
+PortName      : PORTPROMPT:
+PrinterStatus : Normal
+
+2.
+Name           
+----           
+FRONTDESK_BILLS
+
+3.
+Status     Class           FriendlyName                                                                  
+------     -----           ------------                                                                  
+OK         Camera          ASUS IR camera                                                                
+OK         Camera          ASUS FHD webcam    
