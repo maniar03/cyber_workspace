@@ -1,0 +1,7 @@
+Command 1: sw_vers
+Purpose: Displays macOS product name, version and build number.
+Status: Documented, not tested
+
+Command 2: system_profiler SPSoftwareDataType SPHardwareDataType
+Purpose: Displays macOS software and Mac hardware information.
+Status: Documented, not tested
